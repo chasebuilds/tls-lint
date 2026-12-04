@@ -201,6 +201,10 @@ python eval/make_examples.py   # regenerate examples/ (public certs only)
 
 Tests generate every key in memory; only public certificates are ever written, and only to pytest's temp dirs or `examples/`. `.gitignore` excludes `*.key`.
 
+## Related projects
+
+- [dns-zone-lint](https://github.com/chasebuilds/dns-zone-lint): offline DNS zone and email-auth record linter, including CAA.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
