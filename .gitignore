@@ -1,0 +1,35 @@
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# outputs
+out/
+reports/
+*.html
+!examples/*.html
+*.sarif
+eval/results*.json
+
+# notes
+notes/
+NOTES.md
+HANDOFF.md
+task_plan.md
+findings.md
+progress.md
+
+# keys and secrets: never commit private key material
+*.key
+*.p12
+*.pfx
+*-key.pem
+*_key.pem
+.env

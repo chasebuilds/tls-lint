@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tls-lint"
+version = "0.1.0"
+description = "Offline X.509 certificate, chain and TLS server-config linter with a from-scratch DER parser"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "chasebuilds" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["x509", "tls", "certificate", "lint", "asn1", "nginx", "apache", "sarif"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+    "Environment :: Console",
+]
+
+[project.optional-dependencies]
+ecdsa = ["cryptography>=42"]
+dev = ["cryptography>=42", "pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+tls-lint = "tls_lint.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/chasebuilds/tls-lint"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["tls_lint", "gen", "crosscheck"]
