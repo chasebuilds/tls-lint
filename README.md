@@ -207,6 +207,7 @@ Tests generate every key in memory; only public certificates are ever written, a
 - [ssh-audit-lite](https://github.com/chasebuilds/ssh-audit-lite): offline OpenSSH config, authorized_keys and known_hosts auditor.
 - [csp-lab](https://github.com/chasebuilds/csp-lab): offline CSP and HTTP security header analyzer from saved HAR files.
 - [nginx-lint](https://github.com/chasebuilds/nginx-lint): offline nginx config auditor with SARIF output
+- [cert-inventory](https://github.com/chasebuilds/cert-inventory): offline certificate inventory, expiry calendar and owner runbooks
 
 ## License
 
