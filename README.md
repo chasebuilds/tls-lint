@@ -205,6 +205,7 @@ Tests generate every key in memory; only public certificates are ever written, a
 
 - [dns-zone-lint](https://github.com/chasebuilds/dns-zone-lint): offline DNS zone and email-auth record linter, including CAA.
 - [ssh-audit-lite](https://github.com/chasebuilds/ssh-audit-lite): offline OpenSSH config, authorized_keys and known_hosts auditor.
+- [csp-lab](https://github.com/chasebuilds/csp-lab): offline CSP and HTTP security header analyzer from saved HAR files.
 
 ## License
 
